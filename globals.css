@@ -1,0 +1,3 @@
+/* Minimal global styles */
+html,body,#__next {height:100%;}
+body{margin:0;background:#fbfcfd;color:#071024;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
